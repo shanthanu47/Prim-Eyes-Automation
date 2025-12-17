@@ -1,0 +1,32 @@
+{
+  "instruction": "",
+  "imageCount": 0,
+  "images": [],
+  "clickableCount": 2,
+  "clickables": [
+    {
+      "index": 1,
+      "tag": "DIV",
+      "className": "image-captcha",
+      "x": 491.70001220703125,
+      "y": 376.6166687011719,
+      "width": 142,
+      "height": 58
+    },
+    {
+      "index": 2,
+      "tag": "A",
+      "className": "",
+      "x": 735.7666625976562,
+      "y": 378.1166687011719,
+      "width": 52.5,
+      "height": 55
+    }
+  ],
+  "prosopoBox": {
+    "x": 488.98333740234375,
+    "y": 365.8999938964844,
+    "width": 302,
+    "height": 80
+  }
+}

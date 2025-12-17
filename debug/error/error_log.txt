@@ -1,0 +1,15 @@
+BrowserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Program Files\Mozilla Firefox\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\Users\sheno\AppData\Local\Temp\playwright_firefoxdev_profile-sqMC55 -juggler-pipe --width=1920 --height=1080 -silent
+<launched> pid=11364
+[pid=11364] <process did exit: exitCode=0, signal=null>
+[pid=11364] starting temporary directories cleanup
+Call log:
+  - <launching> C:\Program Files\Mozilla Firefox\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\Users\sheno\AppData\Local\Temp\playwright_firefoxdev_profile-sqMC55 -juggler-pipe --width=1920 --height=1080 -silent
+  - <launched> pid=11364
+  - [pid=11364] <process did exit: exitCode=0, signal=null>
+  - [pid=11364] starting temporary directories cleanup
+  - [pid=11364] <gracefully close start>
+  - [pid=11364] finished temporary directories cleanup
+  - [pid=11364] <gracefully close end>
